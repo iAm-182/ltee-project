@@ -1,5 +1,5 @@
 # LTEE variant calling
-[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.25729330.svg)](https://doi.org/10.5281/zenodo.25729330)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25729330-blue.svg)](https://doi.org/10.5281/zenodo.25729330)
 
 Variant calling on three E. coli samples from the Long-Term Evolution Experiment
 
