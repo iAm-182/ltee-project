@@ -60,6 +60,7 @@ summary: results/qc/multiqc/multiqc_report.html. Report: reports/ltee-report.htm
 ## How to cite
 
 See `CITATION.cff`. GitHub shows a "Cite this repository" button for it.
+Ilham Musthofa 'Ainun Najib (2026). LTEE variant calling (v1.0.0). Zenodo. 
 
 ## License
 
