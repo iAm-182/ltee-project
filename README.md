@@ -36,10 +36,25 @@ Action (`.github/workflows/reproduce.yml`) checks that on every push.
 
 Each folder has its own `README.md` with more detail.
 
-## Data
+## Data 
 
-Describe here where the raw data comes from (repository, accession or DOI,
-license) and how it is downloaded. List checksums in `metadata/`.
+Raw reads are a Data Carpentry subset of the Long-Term Evolution Experiment sequencing data (Tenaillon et 
+al. 2016, Nature 536:165-170, BioProject PRJNA295606): three Ara-3 clones at 5,000, 15,000 and 50,000 
+generations, downloaded from figshare (https://ndownloader.figshare.com/files/14418248). The REL606 reference 
+genome comes from NCBI (GCA_000017985.1). Sources, URLs and checksums are in metadata/sources.tsv and 
+metadata/checksums.sha256; pixi run download fetches and verifies them. Raw data is read-only and not committed.
+
+## Hardware 
+
+Developed and tested on Windows 11 with WSL2 (Ubuntu), 4 CPU cores, 8 GB RAM. The full pixi run 
+reproduce needs about 500 MB of disk for the raw data plus the Pixi environments, and takes a few minutes. The 
+pipeline environment requires Linux or macOS; on Windows use WSL2.
+
+## Expected Outputs 
+
+pixi run reproduce runs QC, variant calling and the report. Expected variant counts in 
+results/vcf/: SRR2589044 (5,000 generations) 10 variants, SRR2584863 (15,000) 25, SRR2584866 (50,000) 775. QC 
+summary: results/qc/multiqc/multiqc_report.html. Report: reports/ltee-report.html.
 
 ## How to cite
 
